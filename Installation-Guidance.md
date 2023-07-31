@@ -84,12 +84,12 @@ Also, remember to set the environment that you want to work in by including the 
 
 For sandbox:
 ```html
-<script src="https://sandbox.merchant.razer.com/RMS/API/seamless/3.16/js/MOLPay_seamless.deco.js"></script>
+<script src="https://sandbox.merchant.razer.com/RMS/API/seamless/3.28/js/MOLPay_seamless.deco.js"></script>
 ```
 
 For production:
 ```html
- <script src="https://www.onlinepayment.com.my/RMS/API/seamless/3.17/js/MOLPay_seamless.deco.js"></script>
+ <script src="https://www.onlinepayment.com.my/RMS/API/seamless/3.28/js/MOLPay_seamless.deco.js"></script>
 ```
 
 ### Requery
